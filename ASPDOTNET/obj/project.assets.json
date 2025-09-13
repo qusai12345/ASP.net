@@ -1,0 +1,127 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "ASPDOTNETCore/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v3.1",
+        "compile": {
+          "bin/placeholder/ASPDOTNETCore.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ASPDOTNETCore.dll": {}
+        }
+      },
+      "ASPDOTNETDATA/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v3.1",
+        "dependencies": {
+          "ASPDOTNETCore": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ASPDOTNETDATA.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ASPDOTNETDATA.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ASPDOTNETCore/1.0.0": {
+      "type": "project",
+      "path": "../ASPDOTNETCore/ASPDOTNETCore.csproj",
+      "msbuildProject": "../ASPDOTNETCore/ASPDOTNETCore.csproj"
+    },
+    "ASPDOTNETDATA/1.0.0": {
+      "type": "project",
+      "path": "../ASPDOTNETDATA/ASPDOTNETDATA.csproj",
+      "msbuildProject": "../ASPDOTNETDATA/ASPDOTNETDATA.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "ASPDOTNETCore >= 1.0.0",
+      "ASPDOTNETDATA >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Qusai Alzaghaibeh\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNET\\ASPDOTNET.csproj",
+      "projectName": "ASPDOTNET",
+      "projectPath": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNET\\ASPDOTNET.csproj",
+      "packagesPath": "C:\\Users\\Qusai Alzaghaibeh\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNET\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Qusai Alzaghaibeh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETCore\\ASPDOTNETCore.csproj": {
+              "projectPath": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETCore\\ASPDOTNETCore.csproj"
+            },
+            "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETDATA\\ASPDOTNETDATA.csproj": {
+              "projectPath": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETDATA\\ASPDOTNETDATA.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

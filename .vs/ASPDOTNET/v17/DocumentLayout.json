@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8223A11-F05B-42B2-88FF-70E88C458DF1}|ASPDOTNETDATA\\ASPDOTNETDATA.csproj|c:\\users\\qusai alzaghaibeh\\source\\repos\\aspdotnet\\aspdotnetdata\\usersentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8223A11-F05B-42B2-88FF-70E88C458DF1}|ASPDOTNETDATA\\ASPDOTNETDATA.csproj|solutionrelative:aspdotnetdata\\usersentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDC70AA2-C038-4ED5-B17C-4C5B991ED3DA}|ASPDOTNET\\ASPDOTNET.csproj|c:\\users\\qusai alzaghaibeh\\source\\repos\\aspdotnet\\aspdotnet\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDC70AA2-C038-4ED5-B17C-4C5B991ED3DA}|ASPDOTNET\\ASPDOTNET.csproj|solutionrelative:aspdotnet\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETDATA\\UsersEntity.cs",
+              "RelativeDocumentMoniker": "ASPDOTNETDATA\\UsersEntity.cs",
+              "ToolTip": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNETDATA\\UsersEntity.cs",
+              "RelativeToolTip": "ASPDOTNETDATA\\UsersEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T18:04:23.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNET\\Controller\\UserController.cs",
+              "RelativeDocumentMoniker": "ASPDOTNET\\Controller\\UserController.cs",
+              "ToolTip": "C:\\Users\\Qusai Alzaghaibeh\\source\\repos\\ASPDOTNET\\ASPDOTNET\\Controller\\UserController.cs",
+              "RelativeToolTip": "ASPDOTNET\\Controller\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T17:54:35.151Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

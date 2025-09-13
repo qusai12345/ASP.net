@@ -1,0 +1,54 @@
+﻿@page
+@model ASPDOTNET.Pages.AboutModel
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration config
+
+
+<h1>About Website</h1>
+<h2>@Model.GetPageTitle()</h2>
+<h2>@Model.Title</h2>
+<h3>@Model.getText()</h3>
+<h4>@Model.Getco2()</h4>
+<h4>@config["NewPageAbout"]</h4>
+<h5>@Model.getText()</h5>
+<h6>Qusai Maher</h6>
+
+
+
+
+@{
+	int n1 = 1;
+	int n2 = 2;
+	int n3 = n1 + n2;
+	
+	<h1>@n1</h1>
+}
+
+<h4> @n3 </h4>
+
+
+<table class="table table-dark table-striped">
+	 
+	<thead>
+		<tr>
+			<th>Id</th>
+			<th>Title</th>
+			<th>Auther</th>
+			<th>Price</th>
+		</tr>
+	</thead>
+	<tbody> 
+	@{
+		foreach(var book in Model.GetBooks())
+		{
+			<tr>
+				<td>@book.Id</td>
+				<td>@book.Title</td>
+				<td>@book.Auther</td>
+				<td>@book.price</td>
+			</tr>
+		}
+	}
+	</tbody>
+
+</table>

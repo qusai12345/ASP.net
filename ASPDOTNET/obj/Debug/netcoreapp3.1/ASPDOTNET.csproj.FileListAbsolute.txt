@@ -1,0 +1,7 @@
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.AssemblyInfoInputs.cache
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.AssemblyInfo.cs
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.csproj.CoreCompileInputs.cache
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.RazorAssemblyInfo.cache
+C:\Users\Qusai Alzaghaibeh\source\repos\ASPDOTNET\ASPDOTNET\obj\Debug\netcoreapp3.1\ASPDOTNET.RazorAssemblyInfo.cs
